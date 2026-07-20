@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Demo - JF",
+  "description": "Base de demonstração para vender serviços de agendamento a clínicas médicas, psicológicas e nutricionais em Juiz de Fora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
